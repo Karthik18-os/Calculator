@@ -24,6 +24,11 @@ body {
     padding: 5px;
 }
 
+#display input{
+    background: none;
+    color: #fff
+}
+
 .buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
